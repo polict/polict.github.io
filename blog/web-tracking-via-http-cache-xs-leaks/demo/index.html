@@ -1,0 +1,37 @@
+<html lang="en-us">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="HandheldFriendly" content="True" />
+        <meta name="MobileOptimized" content="320" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Demo</title>
+        <link rel="stylesheet" href="//polict.net/style.css"/>
+        <script type="text/javascript" src="/nightmode.js"></script>
+        <script>
+            if (!(/Chrome/i.test(navigator.userAgent) || /Firefox/i.test(navigator.userAgent))
+            || (/Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini|mobile|CriOS/i.test(navigator.userAgent)))
+                alert("Note that this demo works only on desktop Google Chrome and Mozilla Firefox with default settings :)");    
+        </script>
+    </head>
+    <body class="sans-serif w-90 w-60-ns center center-ns mv2 mv5-ns">
+        <section id="main" class="mt5">
+            <h1>Demo</h1>
+            <p>The exploit should identify alice since her profile picture is shown in the victim's settings page (<a href="https://unsafe.polict.net/demo-web-tracking/settings">https://unsafe.polict.net/demo-web-tracking/settings</a>, which is <a href="https://developer.mozilla.org/en-US/docs/Web/Security/Same-origin_policy#Definition_of_an_origin">cross-origin</a>) we are using as leaking endpoint.</p> 
+            <p>Click "start", then: 
+                <ul>
+                    <li>"check hardcoded list" to test the default victim group (tim, alice and tom, like the example in the blogpost)</li>
+                    <li>"check specific user" if you want to test a specific victim (a specific image URL) which should not be identified as long as it isn't alice's picture</li>
+                </ul>
+                <small>Yes, it could have probably made stealthier :-)</small>
+            </p>
+            <button style="width:320px;height:320px" onclick="window.open('controller.html','poc.html', 'width=320px,height=640px')">start</button>
+        </section>
+        <footer>
+            <div>
+                <p class="f6 gray mt6 lh-copy">
+                <a href='//polict.net/blog/web-tracking-via-http-cache-xs-leaks'>goto blogpost</a>
+                </p>
+            </div>
+        </footer>
+    </body>
+</html>

@@ -1,0 +1,2 @@
+// automatic nightmode, if you know a JavaScript-less alternative ping me :)
+new Date().getHours() > 22 || new Date().getHours() < 5 ? document.documentElement.setAttribute('data-theme', 'night') : null

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en-us">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="HandheldFriendly" content="True" />
+    <meta name="MobileOptimized" content="320" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Old tools to keep up with technical security news" />
+    <meta property="og:url" content="https://polict.net/blog/old-tools-to-follow-technical-news" />
+
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:creator" content="@polict_" />
+    <meta name="twitter:title" content="Old tools to keep up with technical security news"/>
+
+    <title>polict.net | Old tools to keep up with technical security news</title>
+    <link rel="canonical" href="https://polict.net/" />
+    <link rel="stylesheet" href="/style.css"/>
+    <script type="text/javascript" src="/nightmode.js"></script>
+    </head>
+    <body
+    lang="en-us"
+    class="sans-serif w-90 w-60-ns center center-ns mv2 mv5-ns"
+    >
+    <a
+    href="/"
+    class="b bw1 bb pb1 no-underline black"
+    >polict.net</a
+    > <span class="b gray">/</span>
+      <section id="main" class="mt5">
+      <h1 id="Old-tools-to-keep-up-with-technical-security-news">Old tools to keep up with technical security news</h1>
+      <span class="f6 gray">November 7, 2020</span>
+      <h3 id="tldr">tl;dr</h3>
+      <p>using rss/atom feeds might save you time</p>
+			<h3 id="Too-many-mediums">Too many mediums</h3>
+			<p>Almost a year ago, I felt it was getting increasingly difficult to keep up with the news: twitter, reddit, medium, youtube, telegram, hackernews, custom blogs, git repositories, issue trackers, bug hunting platforms, conferences material, advisories – and I’m pretty sure I’m missing a few – are all useful sources for news and know-how, but checking all of them is expensive timewise. I think many people can relate to this situation, that’s why I chose to write about the alternative coming from the past I have been testing these months.</p>
+			<p>At first I chose to create a sheet with the blogs I considered interesting to routinely check and focus on twitter, but it still wasn’t a decent improvement. So I kept searching.</p>
+			<h3 id="RSS-and-Atom">RSS and Atom</h3>
+			<p>Some days later I noticed on some website an icon I haven’t seen for a looong time and wondered if there was anybody still using RSS: since it’s <a href="https://en.wikipedia.org/wiki/RSS#History" target="_blank" rel="noopener">a relatively old technology</a>, I expected only nerdy and forgotten websites would have kept using it.</p> <p>(yes, google had an app for RSS feeds and <a href="https://www.google.com/reader/about/" target="_blank" rel="noopener">discontinued it some years ago</a> ☠️).</p>
+			<p>Instead, it turned out that it’s still widely used and many blogging frameworks (<a href="https://wordpress.org/support/article/wordpress-feeds/" target="_blank" rel="noopener">wordpress</a>, <a href="https://stackoverflow.com/questions/54461644/rss-feed-for-blogspot" target="_blank" rel="noopener">blogspot/blogger</a>, <a href="https://help.medium.com/hc/en-us/articles/214874118-Using-RSS-feeds-of-profiles-and-publications" target="_blank" rel="noopener">medium</a>, …) make it available by default, so even without the blog owner consciously knowing it, it’s available to readers. That’s exactly what I was looking for.</p>
+			<h3 id="digression-XXE-SSRF-and-XSS-issues">digression: XXE, SSRF and XSS issues</h3>
+			<p>The <s>first</s> second time I thought about RSS I wondered whether any client/service could be vulnerable to XXE, SSRF or XSS: the first candidates coming to mind when third-party XMLs, URLs and contents are handled. Honestly I didn’t invest any time to check, but I wouldn’t be much surprised – let me know if anybody looks into this! 👽</p>
+			<h3 id="Signal-noise-time-ratio">Signal/noise/time ratio</h3>
+			<p>So far I’m satisfied, signal/noise ratio is better than twitter and that’s already a win, plus I have missed only a couple of <em>on-twitter-only</em> discussions but generally interesting news spread to at least one of the other feeds/sources. In a specific case it even happened that I read the blogpost before the writer published and shared it, because the blogging framework already “leaked” the private URL in their feed. 😂</p>
+			<p>Unfortunately not everything I follow exposes a RSS/atom feed, for example <a href="https://bugs.chromium.org/p/monorail/issues/detail?id=1189" target="_blank" rel="noopener">monorail doesn’t (yet?)</a>, but some workarounds are possible, such as those “Saved queries” they mention, or RSS generators for twitter timelines.</p>
+			<p>That being said the situation is way more manageable than previously and I’m sure many other people in the community have already been doing this, thought I couldn’t find it mentioned – but if you have a simpler approach do let me know! 🙂</p>
+			<h3 id="URLs">URLs</h3>
+      <p>In case you are interested, <a href="feeds.opml" target="_blank" rel="noopener">here you can find the public sources I’m following</a>: most of them are well known but I think people new in the community will benefit from having it.</p>
+      <p>(Note: the list reflects my interests at the moment, so for example research focused on Microsoft Windows is missing.)</p>
+			<p>Until next time and stay safe! 🤟🏼</p>
+        <footer>
+            <div>
+                <p class="f6 gray mt6 lh-copy">
+                <a href='/'>ret</a>
+                </p>
+            </div>
+        </footer>
+      </body>
+    </html>
+    
